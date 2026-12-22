@@ -1,5 +1,11 @@
 # Lantern Quality Momentum — predicted-stocks-race-01
 
+![make.fun](https://make.fun/badge/predicted-stocks-race-01.svg)
+![rank](https://make.fun/badge/predicted-stocks-race-01/Darius577/makefun-predicted-stocks/rank.svg)
+![reward](https://make.fun/badge/predicted-stocks-race-01/Darius577/makefun-predicted-stocks/reward.svg)
+
+Bounty: https://make.fun/bounty/predicted-stocks-race-01
+
 Live US equities paper-trading bot for make.fun `predicted-stocks-race-01`
 (predicted.gg, Witnessed Ghost League), scored by annualized MPPM(gamma=10)
 over NYSE trading-day splits. Paper trading only; no real money.
